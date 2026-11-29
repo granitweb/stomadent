@@ -1,0 +1,16 @@
+Фото — Unsplash, лицензия Unsplash (https://unsplash.com/license): бесплатно, в т.ч. коммерчески, атрибуция не обязательна.
+Люди на фото — модели со стока, а не сотрудники клиники. Перед запуском заменить фото врачей настоящими.
+
+hero-1600.webp	https://unsplash.com/photos/BiknMFl7iOw
+hero-800.webp	https://unsplash.com/photos/BiknMFl7iOw
+about.webp	https://unsplash.com/photos/QA9fRIi6sFw
+cta.webp	https://unsplash.com/photos/e7MJLM5VGjY
+svc-exam.webp	https://unsplash.com/photos/8BkF0sTC6Uo
+svc-hygiene.webp	https://unsplash.com/photos/7n50uixCBV8
+svc-treatment.webp	https://unsplash.com/photos/-_u2i16I-jc
+svc-implant.webp	https://unsplash.com/photos/eHwRLpfHSKY
+svc-whitening.webp	https://unsplash.com/photos/KzmhiJJ041M
+svc-ortho.webp	https://unsplash.com/photos/uTUsnv_UCSQ
+doctor-1.webp	https://unsplash.com/photos/HGiYag5IjXw
+doctor-2.webp	https://unsplash.com/photos/XSPFs82j_v0
+doctor-3.webp	https://unsplash.com/photos/ODM_VsTM2QQ

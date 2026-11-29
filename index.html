@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Стомадент — стоматология в Ростове-на-Дону с 1998 года</title>
+  <meta name="description" content="Стоматологическая клиника «Стомадент» в Ростове-на-Дону: лечение зубов, имплантация, брекеты и элайнеры, гигиена, детский приём. Две клиники, пн–сб 8:00–20:00.">
+  <!-- Концепт: показывать без индексации -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0f5c5a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="vendor/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Lora для концепта — с Google Fonts; без сети заголовки будут Georgia. На проде — свои файлы в vendor/fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=6">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+
+  <!-- Верхняя полоса: только 8-800 и часы, адреса — в блоке «Клиники». На телефоне скрыта -->
+  <div class="topbar">
+    <div class="container topbar__row">
+      <span class="topbar__item"><i data-lucide="clock"></i>Пн–Сб 8:00–20:00, воскресенье — выходной</span>
+      <span class="topbar__item"><i data-lucide="map-pin"></i>Две клиники в Ростове-на-Дону</span>
+      <a class="topbar__phone" href="tel:+78003332797"><i data-lucide="phone"></i>8-800-333-27-97 <span>бесплатно по России</span></a>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header__row">
+      <a class="logo" href="#top" aria-label="Стомадент — на главную">
+        <!-- Логотип-заглушка: нужен векторный оригинал клиники -->
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="96 24" stroke-linecap="round" transform="rotate(-60 20 20)"/>
+          <path d="M13.2 12.5c2.4-1.6 4.4-.6 6.8.3 2.4-.9 4.4-1.9 6.8-.3 2.5 1.8 2.4 5.6 1.3 8.7-.8 2.3-1.3 4.2-1.7 6.6-.3 1.7-2.3 1.9-2.8.2l-1.4-5c-.4-1.3-2.1-1.3-2.5 0l-1.4 5c-.5 1.7-2.5 1.5-2.8-.2-.4-2.4-.9-4.3-1.7-6.6-1.1-3.1-1.2-6.9 1.4-8.7Z" fill="currentColor"/>
+        </svg>
+        <span class="logo__text">Стомадент</span>
+      </a>
+      <nav class="nav" aria-label="Основное меню">
+        <a href="#services">Услуги и цены</a>
+        <a href="#doctors">Врачи</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#offers">Скидки</a>
+        <a href="#clinics">Клиники</a>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--ghost btn--sm header__call" href="tel:+78003332797"><i data-lucide="phone"></i><span>8-800-333-27-97</span></a>
+        <a class="btn btn--primary btn--sm" href="#booking">Записаться</a>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню"><i data-lucide="menu"></i></button>
+      </div>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" hidden aria-label="Меню">
+      <a href="#services">Услуги и цены</a>
+      <a href="#doctors">Врачи</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#offers">Скидки</a>
+      <a href="#clinics">Клиники и контакты</a>
+      <a class="mobile-menu__phone" href="tel:+78003332797"><i data-lucide="phone"></i>8-800-333-27-97 · бесплатно</a>
+      <p class="mobile-menu__hours">Пн–Сб 8:00–20:00</p>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ПЕРВЫЙ ЭКРАН -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow"><span class="dot"></span>Стоматология в Ростове-на-Дону с&nbsp;1998&nbsp;года</p>
+          <h1>Стоматология, к&nbsp;которой хочется <em>возвращаться</em></h1>
+          <p class="hero__lead">Лечим, протезируем и выравниваем зубы взрослым и детям. Две клиники, двенадцать специалистов и план лечения, понятный ещё до первой процедуры.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#booking">Записаться на приём<i data-lucide="arrow-right"></i></a>
+            <a class="btn btn--ghost" href="tel:+78003332797"><i data-lucide="phone"></i>Позвонить</a>
+          </div>
+          <div class="hero__proof">
+            <a class="proof-card" href="https://prodoctorov.ru/rostov-na-donu/set/1019-stomatologiya-stomadent/" target="_blank" rel="noopener">
+              <span class="proof-card__num">490</span>
+              <span class="proof-card__label">отзывов пациентов<br>на ПроДокторов</span>
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+            <div class="proof-card proof-card--chip">
+              <span class="proof-card__num">0&nbsp;₽</span>
+              <span class="proof-card__label">первичная<br>консультация*</span>
+            </div>
+          </div>
+          <p class="footnote">* Первичный осмотр терапевта. Консультация с фотопротоколом и планом лечения — 2&nbsp;000&nbsp;₽. Условия уточняйте у администратора.</p>
+        </div>
+        <div class="hero__media">
+          <div class="arch">
+            <img src="images/hero-800.webp" srcset="images/hero-800.webp 800w, images/hero-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 520px" width="800" height="560" alt="Врач-стоматолог осматривает пациента" fetchpriority="high">
+          </div>
+          <div class="float-card float-card--hours">
+            <i data-lucide="calendar-check"></i>
+            <div><strong>Пн–Сб 8:00–20:00</strong><span>в обеих клиниках</span></div>
+          </div>
+          <div class="float-card float-card--dms">
+            <i data-lucide="shield-check"></i>
+            <div><strong>Принимаем по ДМС</strong><span>30+ страховых компаний</span></div>
+          </div>
+          <span class="photo-note">Иллюстрация</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПОЛОСА ДОВЕРИЯ -->
+    <section class="trust" aria-label="Коротко о клинике">
+      <div class="container trust__row">
+        <div class="trust__item"><strong>1998</strong><span>год основания</span></div>
+        <div class="trust__item"><strong>2</strong><span>клиники в Ростове</span></div>
+        <div class="trust__item"><strong>12</strong><span>врачей и гигиенистов</span></div>
+        <div class="trust__item"><strong>6</strong><span>дней в неделю, 8:00–20:00</span></div>
+      </div>
+    </section>
+
+    <!-- УСЛУГИ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Услуги и цены</p>
+            <h2>Всё для здоровья зубов — в&nbsp;одной клинике</h2>
+          </div>
+          <p class="section__aside">Цены из прайса клиники. Точную стоимость врач назовёт после осмотра — она зависит от сложности случая.</p>
+        </div>
+        <div class="services">
+          <article class="svc">
+            <div class="svc__img"><img src="images/svc-treatment.webp" alt="" loading="lazy" width="640" height="420"></div>
+            <div class="svc__body">
+              <h3>Лечение кариеса</h3>
+              <p>Пломба из светоотверждаемого материала, анестезия и полировка — одной ценой.</p>
+              <p class="svc__price"><span>всё включено</span>9&nbsp;500&nbsp;₽</p>
+            </div>
+          </article>
+          <article class="svc">
+            <div class="svc__img"><img src="images/svc-exam.webp" alt="" loading="lazy" width="640" height="420"></div>
+            <div class="svc__body">
+              <h3>Лечение каналов</h3>
+              <p>Эндодонтия с операционным микроскопом — в одно или два посещения.</p>
+              <p class="svc__price"><span>от</span>16&nbsp;000&nbsp;₽</p>
+            </div>
+          </article>
+          <article class="svc">
+            <div class="svc__img"><img src="images/svc-implant.webp" alt="" loading="lazy" width="640" height="420"></div>
+            <div class="svc__body">
+              <h3>Имплантация</h3>
+              <p>Системы Alpha Bio, MIS, Nobel, Straumann. Коронки на имплантатах, All-on-4.</p>
+              <p class="svc__price"><span>установка от</span>30&nbsp;000&nbsp;₽</p>
+            </div>
+          </article>
+          <article class="svc">
+            <div class="svc__img"><img src="images/svc-ortho.webp" alt="" loading="lazy" width="640" height="420"></div>
+            <div class="svc__body">
+              <h3>Брекеты и элайнеры</h3>
+              <p>Металлические и керамические брекеты, элайнеры Spark и Eurokappa.</p>
+              <p class="svc__price"><span>брекеты, 1 челюсть, от</span>65&nbsp;000&nbsp;₽</p>
+            </div>
+          </article>
+          <article class="svc">
+            <div class="svc__img"><img src="images/svc-hygiene.webp" alt="" loading="lazy" width="640" height="420"></div>
+            <div class="svc__body">
+              <h3>Профессиональная гигиена</h3>
+              <p>Ультразвук и Air Flow — снимаем камень и налёт. Раз в полгода — дешевле.</p>
+              <p class="svc__price"><span>от</span>6&nbsp;000&nbsp;₽</p>
+            </div>
+          </article>
+          <article class="svc">
+            <div class="svc__img"><img src="images/svc-whitening.webp" alt="" loading="lazy" width="640" height="420"></div>
+            <div class="svc__body">
+              <h3>Отбеливание Zoom</h3>
+              <p>Кабинетное отбеливание за одно посещение. Есть и домашнее — по капам.</p>
+              <p class="svc__price"><span>одна челюсть</span>25&nbsp;000&nbsp;₽</p>
+            </div>
+          </article>
+        </div>
+        <div class="more-services">
+          <p><strong>А ещё:</strong> удаление зубов и хирургия, синус-лифтинг, протезирование и коронки, виниры, реставрация, лечение дёсен, детский приём.</p>
+          <a class="btn btn--ghost" href="https://zubzdorov.ru/price/" target="_blank" rel="noopener">Все услуги и цены<i data-lucide="arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПЕРВЫЙ ВИЗИТ -->
+    <section class="section section--sand" id="visit">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Первый визит</p>
+            <h2>Как проходит первый приём</h2>
+          </div>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">1</span>
+            <h3>Звонок или заявка</h3>
+            <p>Администратор подберёт врача, клинику и удобное время. Перезваниваем в рабочие часы.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">2</span>
+            <h3>Осмотр и консультация</h3>
+            <p>Врач осмотрит зубы и расскажет, что происходит. При необходимости — снимок и фотопротокол.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">3</span>
+            <h3>План и стоимость</h3>
+            <p>Вы получаете план лечения по этапам с ценой каждого — и решаете, с чего начать.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ПОЧЕМУ МЫ -->
+    <section class="section" id="why">
+      <div class="container why">
+        <div class="why__media">
+          <img src="images/about.webp" alt="Врач объясняет пациентке план лечения на модели челюсти" loading="lazy" width="1000" height="760">
+          <span class="photo-note">Иллюстрация</span>
+        </div>
+        <div class="why__text">
+          <p class="eyebrow">Почему выбирают нас</p>
+          <h2>Опыт, оборудование и&nbsp;внимательный подход</h2>
+          <ul class="why__list">
+            <li><i data-lucide="microscope"></i><div><strong>Микроскоп при лечении каналов</strong><span>Видно то, что не разглядеть глазом, — меньше риска пропустить канал.</span></div></li>
+            <li><i data-lucide="scan-line"></i><div><strong>Цифровое сканирование</strong><span>Скан челюсти вместо слепочной массы, коронки по цифровому протоколу.</span></div></li>
+            <li><i data-lucide="syringe"></i><div><strong>Местная анестезия</strong><span>Аппликационная и инъекционная — врач подберёт вариант до начала лечения.</span></div></li>
+            <li><i data-lucide="users"></i><div><strong>Лечим всю семью</strong><span>Детский стоматолог, адаптационный приём для малышей, семейная скидка.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ВРАЧИ -->
+    <section class="section section--sand" id="doctors">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Врачи</p>
+            <h2>Специалисты клиники</h2>
+          </div>
+          <div class="slider-nav">
+            <button class="icon-btn icon-btn--round" type="button" data-slide="-1" aria-label="Предыдущие врачи"><i data-lucide="arrow-left"></i></button>
+            <button class="icon-btn icon-btn--round" type="button" data-slide="1" aria-label="Следующие врачи"><i data-lucide="arrow-right"></i></button>
+          </div>
+        </div>
+        <!-- Фото — с сайта клиники по прямой ссылке (для концепта). Не загрузилось — остаются инициалы -->
+        <div class="doctors" id="doctorsTrack" tabindex="0" role="region" aria-label="Специалисты клиники, лента прокручивается">
+          <article class="doc"><div class="doc__photo" data-initials="ЕБ"><img src="https://zubzdorov.ru/upload/resize_cache/iblock/0a9/263_399_1/0a94475586a0f43877baee7e7c43d9c7.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" width="263" height="389"></div><h3>Березин Евгений Евгеньевич</h3><p>Директор, стоматолог-ортопед</p></article>
+          <article class="doc"><div class="doc__photo" data-initials="ВТ"><img src="https://zubzdorov.ru/upload/resize_cache/iblock/b05/263_399_1/b05ea6e7ff543818d0f810a9c7690c01.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" width="263" height="389"></div><h3>Топузян Вартан Гургенович</h3><p>Стоматолог-хирург, челюстно-лицевой хирург</p></article>
+          <article class="doc"><div class="doc__photo" data-initials="КТ"><img src="https://zubzdorov.ru/upload/resize_cache/iblock/a78/263_399_1/a78647342d57ca2ee900368fb9aec41b.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" width="263" height="389"></div><h3>Тамкович Кристина Юрьевна</h3><p>Стоматолог-терапевт, детский стоматолог</p></article>
+          <article class="doc"><div class="doc__photo" data-initials="ВТ"><img src="https://zubzdorov.ru/upload/resize_cache/iblock/ec6/263_399_1/ec67b13fd7687044a3f31f5e265a2001.png" alt="" loading="lazy" referrerpolicy="no-referrer" width="263" height="389"></div><h3>Толстенев Владислав Валерьевич</h3><p>Стоматолог-ортопед</p></article>
+          <article class="doc"><div class="doc__photo" data-initials="ВО"><img src="https://zubzdorov.ru/upload/resize_cache/iblock/637/263_399_1/637516e159b2a53fd90d6faa9e34fb4c.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" width="263" height="389"></div><h3>Осадчий Виктор Васильевич</h3><p>Стоматолог-ортопед</p></article>
+          <article class="doc"><div class="doc__photo" data-initials="СМ"><img src="https://zubzdorov.ru/upload/resize_cache/iblock/53f/263_399_1/53fb3401843a60a253d7951077998362.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" width="263" height="389"></div><h3>Маркарян Сона Оганесовна</h3><p>Стоматолог-терапевт</p></article>
+          <article class="doc"><div class="doc__photo" data-initials="ТЛ"><img src="https://zubzdorov.ru/upload/resize_cache/iblock/7ff/263_399_1/7ffb54557cc50a9b58031a1011d55e5c.png" alt="" loading="lazy" referrerpolicy="no-referrer" width="263" height="389"></div><h3>Лисицкая Татьяна Леонидовна</h3><p>Стоматолог-терапевт</p></article>
+          <article class="doc"><div class="doc__photo" data-initials="РА"><img src="https://zubzdorov.ru/upload/resize_cache/iblock/125/263_399_1/125bc51e8796065fb23a4cc6a10eeafc.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" width="263" height="389"></div><h3>Аминов Руслан Мехтихонович</h3><p>Стоматолог-терапевт</p></article>
+          <article class="doc"><div class="doc__photo" data-initials="ДД"><img src="https://zubzdorov.ru/upload/resize_cache/iblock/823/263_399_1/823dacd1bff330d9eaa7fa627cef0524.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" width="263" height="389"></div><h3>Должиков Дмитрий Сергеевич</h3><p>Стоматолог-терапевт</p></article>
+          <article class="doc"><div class="doc__photo" data-initials="ВБ"><img src="https://zubzdorov.ru/upload/resize_cache/iblock/5dd/263_399_1/5dd14e5fb02c99de013aa6f7241bcaff.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" width="263" height="389"></div><h3>Бабичева Вера Анатольевна</h3><p>Стоматолог-терапевт</p></article>
+          <article class="doc"><div class="doc__photo" data-initials="ЮИ"><img src="https://zubzdorov.ru/upload/resize_cache/iblock/d8f/263_399_1/d8f972795e20eec8a3e629f88d78c911.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" width="263" height="389"></div><h3>Ишоева Юлиана Эдуардовна</h3><p>Гигиенист стоматологический</p></article>
+          <article class="doc"><div class="doc__photo" data-initials="АН"><img src="https://zubzdorov.ru/upload/resize_cache/iblock/2b4/263_399_1/2b4caadcf740b8af50e651a62c6fe9b3.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" width="263" height="389"></div><h3>Никитюк Александра Вячеславовна</h3><p>Гигиенист стоматологический</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Отзывы</p>
+            <h2>Что говорят пациенты</h2>
+          </div>
+        </div>
+        <div class="reviews">
+          <a class="review review--pd" href="https://prodoctorov.ru/rostov-na-donu/set/1019-stomatologiya-stomadent/" target="_blank" rel="noopener">
+            <span class="review__big">490</span>
+            <span class="review__pd-text">отзывов о клинике и врачах на ПроДокторов</span>
+            <span class="review__link">Читать все отзывы<i data-lucide="arrow-up-right"></i></span>
+          </a>
+          <figure class="review">
+            <i data-lucide="quote" class="review__quote"></i>
+            <blockquote>Уже давно посещаю клинику, всё нравится здесь! &lt;…&gt; В кабинете было чисто и уютно, оборудование современное. Персонал клиники всегда гостеприимный и вежливый.</blockquote>
+            <figcaption><span class="avatar">Н</span><span><strong>Надежда</strong><small>отзыв на сайте клиники, ноябрь 2019</small></span></figcaption>
+          </figure>
+          <div class="review review--cta">
+            <h3>Лечились у нас?</h3>
+            <p>Расскажите, как всё прошло, — это помогает другим пациентам выбрать врача.</p>
+            <a class="btn btn--ghost btn--sm" href="https://prodoctorov.ru/rostov-na-donu/set/1019-stomatologiya-stomadent/" target="_blank" rel="noopener">Оставить отзыв</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- СКИДКИ -->
+    <section class="section section--teal" id="offers">
+      <div class="container offers">
+        <div class="offers__head">
+          <p class="eyebrow eyebrow--light">Постоянные скидки</p>
+          <h2>Для всей семьи</h2>
+        </div>
+        <div class="offer">
+          <strong>5–10%</strong>
+          <h3>Программа «Семья»</h3>
+          <p>2–3 человека — скидка 5%, от 4 человек — 10%. Не обязательно приходить в один день. На терапию и гигиену.</p>
+        </div>
+        <div class="offer">
+          <strong>7%</strong>
+          <h3>В день рождения</h3>
+          <p>Неделю до и неделю после дня рождения — на терапию и профессиональную гигиену.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ВОПРОСЫ -->
+    <section class="section" id="faq">
+      <div class="container faq">
+        <div>
+          <p class="eyebrow">Вопросы</p>
+          <h2>Частые вопросы</h2>
+          <p class="section__aside">Не нашли ответ — позвоните, администратор подскажет.</p>
+          <a class="btn btn--ghost btn--sm" href="tel:+78003332797"><i data-lucide="phone"></i>8-800-333-27-97</a>
+        </div>
+        <div class="faq__list">
+          <details>
+            <summary>Принимаете по ДМС и ОМС?</summary>
+            <p>По ДМС — да, у клиники договоры более чем с 30 страховыми компаниями (список — на странице <a href="https://zubzdorov.ru/contacts/" target="_blank" rel="noopener">контактов</a>). По ОМС клиника не работает — только платные услуги и ДМС.</p>
+          </details>
+          <details>
+            <summary>Сколько стоит консультация?</summary>
+            <p>Первичный осмотр терапевта — 0&nbsp;₽. Консультация с фотопротоколом и планом лечения — 2&nbsp;000&nbsp;₽. Первичная консультация ортодонта — 1&nbsp;000&nbsp;₽ для ребёнка и 1&nbsp;500&nbsp;₽ для взрослого.</p>
+          </details>
+          <details>
+            <summary>Лечите детей?</summary>
+            <p>Да, в клинике есть детский стоматолог. Первичный осмотр ребёнка — 500&nbsp;₽. Для маленьких пациентов есть адаптационный приём — знакомство с врачом и кабинетом без лечения.</p>
+          </details>
+          <details>
+            <summary>Будет ли больно?</summary>
+            <p>Перед лечением врач делает местную анестезию — аппликационную и инъекционную. Расскажите врачу о своих опасениях и аллергиях: он подберёт препарат.</p>
+          </details>
+          <details>
+            <summary>Как можно оплатить?</summary>
+            <p>Наличными или картой — в обеих клиниках.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- КЛИНИКИ -->
+    <section class="section section--sand" id="clinics">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Клиники</p>
+            <h2>Две клиники в Ростове-на-Дону</h2>
+          </div>
+          <p class="section__aside">Единый номер: <a href="tel:+78003332797">8-800-333-27-97</a>, звонок бесплатный.</p>
+        </div>
+        <div class="clinics">
+          <article class="clinic">
+            <div class="clinic__body">
+              <h3>На Варфоломеева</h3>
+              <p class="clinic__addr"><i data-lucide="map-pin"></i>ул. Варфоломеева, 148</p>
+              <p><i data-lucide="phone"></i><a href="tel:+78632888007">+7 (863) 288-80-07</a></p>
+              <p><i data-lucide="clock"></i>Пн–Сб 8:00–20:00</p>
+              <a class="btn btn--ghost btn--sm" href="https://yandex.ru/maps/?text=%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C%20%D1%83%D0%BB.%20%D0%92%D0%B0%D1%80%D1%84%D0%BE%D0%BB%D0%BE%D0%BC%D0%B5%D0%B5%D0%B2%D0%B0%2C%20148" target="_blank" rel="noopener"><i data-lucide="navigation"></i>Маршрут</a>
+            </div>
+          </article>
+          <article class="clinic">
+            <div class="clinic__body">
+              <h3>На Халтуринском</h3>
+              <p class="clinic__addr"><i data-lucide="map-pin"></i>пер. Халтуринский, 46а</p>
+              <p><i data-lucide="phone"></i><a href="tel:+78632441511">+7 (863) 244-15-11</a></p>
+              <p><i data-lucide="clock"></i>Пн–Сб 8:00–20:00</p>
+              <a class="btn btn--ghost btn--sm" href="https://yandex.ru/maps/?text=%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C%20%D0%BF%D0%B5%D1%80.%20%D0%A5%D0%B0%D0%BB%D1%82%D1%83%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%2C%2046%D0%B0" target="_blank" rel="noopener"><i data-lucide="navigation"></i>Маршрут</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЗАПИСЬ -->
+    <section class="section" id="booking">
+      <div class="container booking">
+        <div class="booking__text">
+          <p class="eyebrow">Запись</p>
+          <h2>Запишитесь на&nbsp;приём</h2>
+          <p>Оставьте номер — администратор перезвонит в рабочее время, подберёт врача и время. Или позвоните сами:</p>
+          <a class="booking__phone" href="tel:+78003332797">8-800-333-27-97</a>
+          <p class="muted">Пн–Сб 8:00–20:00 · звонок бесплатный</p>
+        </div>
+        <form class="form" id="bookingForm" novalidate>
+          <label class="field">
+            <span>Ваше имя</span>
+            <input name="name" type="text" autocomplete="name" maxlength="60" placeholder="Как к вам обращаться">
+          </label>
+          <label class="field">
+            <span>Телефон *</span>
+            <input name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+7 (___) ___-__-__">
+          </label>
+          <label class="field">
+            <span>Клиника</span>
+            <select name="clinic">
+              <option>Любая, где раньше есть время</option>
+              <option>ул. Варфоломеева, 148</option>
+              <option>пер. Халтуринский, 46а</option>
+            </select>
+          </label>
+          <label class="check">
+            <input type="checkbox" name="consent">
+            <span>Согласен на обработку персональных данных по <a href="#">политике конфиденциальности</a></span>
+          </label>
+          <button class="btn btn--primary btn--block" type="submit">Жду звонка</button>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Предупреждение о противопоказаниях: крупно, на самой странице (ст. 24 ФЗ «О рекламе») -->
+    <section class="warning" aria-label="Предупреждение">
+      <div class="container">
+        <p>Имеются противопоказания. Необходима консультация специалиста</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="logo logo--light" href="#top" aria-label="Стомадент — наверх">
+          <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="96 24" stroke-linecap="round" transform="rotate(-60 20 20)"/>
+            <path d="M13.2 12.5c2.4-1.6 4.4-.6 6.8.3 2.4-.9 4.4-1.9 6.8-.3 2.5 1.8 2.4 5.6 1.3 8.7-.8 2.3-1.3 4.2-1.7 6.6-.3 1.7-2.3 1.9-2.8.2l-1.4-5c-.4-1.3-2.1-1.3-2.5 0l-1.4 5c-.5 1.7-2.5 1.5-2.8-.2-.4-2.4-.9-4.3-1.7-6.6-1.1-3.1-1.2-6.9 1.4-8.7Z" fill="currentColor"/>
+          </svg>
+          <span class="logo__text">Стомадент</span>
+        </a>
+        <p class="footer__muted">ООО Фирма «Стомадент»<br>ОГРН 1026103278080 · ИНН 6164000040<br>Лицензия на медицинскую деятельность № [заполнить] от [дата], выдана [орган]</p>
+      </div>
+      <div>
+        <h4>Клиники</h4>
+        <p>ул. Варфоломеева, 148<br><a href="tel:+78632888007">+7 (863) 288-80-07</a></p>
+        <p>пер. Халтуринский, 46а<br><a href="tel:+78632441511">+7 (863) 244-15-11</a></p>
+      </div>
+      <div>
+        <h4>Пациентам</h4>
+        <a href="https://zubzdorov.ru/price/" target="_blank" rel="noopener">Цены</a>
+        <a href="https://zubzdorov.ru/about/license/" target="_blank" rel="noopener">Лицензии</a>
+        <a href="https://zubzdorov.ru/about/doc/" target="_blank" rel="noopener">Документы</a>
+        <a href="https://zubzdorov.ru/about/supervisors/" target="_blank" rel="noopener">Контролирующие органы</a>
+        <a href="https://zubzdorov.ru/?special_version=Y" target="_blank" rel="noopener">Версия для слабовидящих</a>
+      </div>
+      <div>
+        <h4>Связь</h4>
+        <a class="footer__phone" href="tel:+78003332797">8-800-333-27-97</a>
+        <p class="footer__muted">Пн–Сб 8:00–20:00</p>
+        <div class="footer__social">
+          <a class="icon-btn icon-btn--round" href="https://wa.me/79897104411" target="_blank" rel="noopener" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+          <a class="icon-btn icon-btn--round icon-btn--text" href="https://vk.ru/stomadent_rostovv" target="_blank" rel="noopener" aria-label="ВКонтакте">VK</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>Сайт носит информационный характер и не является публичной офертой. Цены — по прайсу на сайте клиники (ноябрь 2026), актуальность уточняйте у администратора.</p>
+      <p><a href="#">Политика конфиденциальности</a> · <a href="#">Согласие на обработку данных</a> · © <span id="year">2026</span> Стомадент</p>
+      <p class="footer__concept">Концепт редизайна. Фото с пометкой «Иллюстрация» и фото услуг — со стока, не клиника и не её сотрудники.</p>
+    </div>
+  </footer>
+
+  <!-- Липкая панель на телефоне: позвонить или записаться -->
+  <div class="mobile-bar" id="mobileBar">
+    <a class="btn btn--ghost" href="tel:+78003332797"><i data-lucide="phone"></i>Позвонить</a>
+    <a class="btn btn--primary" href="#booking">Записаться</a>
+  </div>
+
+  <script src="vendor/lucide/lucide.min.js" defer></script>
+  <script src="script.js?v=6" defer></script>
+</body>
+</html>

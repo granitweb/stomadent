@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Стомадент — ПК и телефон</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600&display=swap">
+  <style>
+    @font-face {
+      font-family: 'Onest';
+      src: url('vendor/fonts/onest-cyrillic.woff2') format('woff2');
+      font-weight: 400 800;
+      unicode-range: U+0400-045F, U+2116;
+    }
+    @font-face {
+      font-family: 'Onest';
+      src: url('vendor/fonts/onest-latin.woff2') format('woff2');
+      font-weight: 400 800;
+      unicode-range: U+0000-00FF, U+2000-206F;
+    }
+    :root {
+      --bg: #ebe3d5;
+      --ink: #1d2726;
+      --muted: #56615f;
+      --teal: #0f5c5a;
+      --gold: #c49a45;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; background: radial-gradient(120% 90% at 50% 0%, #f7f3ec 0%, var(--bg) 70%);
+      color: var(--ink); font: 400 16px/1.5 'Onest', system-ui, sans-serif;
+      display: flex; flex-direction: column; overflow: hidden;
+    }
+    .top { display: flex; align-items: center; gap: 24px; padding: 20px 40px 0; }
+    .top h1 { margin: 0; font: 600 26px/1.1 'Lora', Georgia, serif; color: var(--teal); }
+    .top p { margin: 0; color: var(--muted); font-size: 15px; }
+    .controls { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+    .controls button, .controls select {
+      height: 40px; padding: 0 16px; border-radius: 999px; border: 1.5px solid rgba(15, 92, 90, .3);
+      background: #fff; color: var(--teal); font: 600 14px/1 'Onest', sans-serif; cursor: pointer;
+    }
+    .controls button:hover { border-color: var(--teal); }
+    .controls button.is-primary { background: var(--teal); color: #fff; border-color: var(--teal); }
+    .progress { height: 3px; margin: 16px 40px 0; background: rgba(15, 92, 90, .12); border-radius: 3px; overflow: hidden; }
+    .progress span { display: block; height: 100%; width: 0; background: var(--gold); }
+
+    .stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; gap: 48px; padding: 24px 40px 32px; }
+    .device { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+    .label { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+
+    /* Окно браузера */
+    .browser { border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 30px 60px -30px rgba(29, 39, 38, .45), 0 0 0 1px rgba(29, 39, 38, .08); }
+    .browser__bar { height: 36px; display: flex; align-items: center; gap: 7px; padding: 0 14px; background: #f1ede6; border-bottom: 1px solid #e2d9ca; }
+    .browser__bar i { width: 11px; height: 11px; border-radius: 50%; background: #d9cfbf; }
+    .browser__bar i:nth-child(1) { background: #ec6a5e; }
+    .browser__bar i:nth-child(2) { background: #f4bf4f; }
+    .browser__bar i:nth-child(3) { background: #61c554; }
+    .browser__url {
+      margin: 0 auto; transform: translateX(-24px); padding: 4px 40px; border-radius: 8px; background: #fff;
+      font-size: 12px; color: var(--muted);
+    }
+
+    /* Телефон */
+    .phone { padding: 11px; border-radius: 46px; background: #151c1b; box-shadow: 0 30px 60px -30px rgba(29, 39, 38, .55), inset 0 0 0 2px #2e3836; }
+    .phone .screen { border-radius: 36px; position: relative; }
+    /* Строка состояния телефона: время, «островок» камеры, значки. Высота — в долях экрана, масштабируется вместе с ним */
+    .status {
+      position: absolute; top: 0; left: 0; width: 375px; height: 44px; transform-origin: 0 0;
+      display: flex; align-items: center; justify-content: space-between; padding: 4px 28px 0 38px;
+      background: #f7f3ec; color: var(--ink); font-size: 15px; font-weight: 700; z-index: 2;
+    }
+    .status__island { position: absolute; left: 50%; top: 9px; height: 28px; width: 112px; transform: translateX(-50%); border-radius: 99px; background: #151c1b; }
+    .status__icons { display: flex; gap: 4px; align-items: center; }
+    .status__icons i { display: block; width: 4px; border-radius: 1px; background: var(--ink); }
+    .status__icons i:nth-child(1) { height: 5px; } .status__icons i:nth-child(2) { height: 7px; }
+    .status__icons i:nth-child(3) { height: 9px; } .status__icons i:nth-child(4) { height: 11px; }
+    .status__icons b { display: block; width: 20px; height: 10px; margin-left: 4px; border-radius: 3px; border: 1.5px solid var(--ink); box-shadow: inset -6px 0 0 #f7f3ec, inset 0 0 0 1.5px #f7f3ec; background: var(--ink); }
+
+    .screen { position: relative; overflow: hidden; background: #f7f3ec; }
+    .screen iframe { position: absolute; top: 0; left: 0; border: 0; transform-origin: 0 0; pointer-events: none; }
+
+    @media (max-width: 760px) {
+      body { overflow: auto; }
+      .top { flex-wrap: wrap; padding: 16px 16px 0; }
+      .controls { margin-left: 0; }
+      .progress { margin: 12px 16px 0; }
+      .stage { flex-direction: column; padding: 24px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Стомадент — новый сайт</h1>
+      <p>Концепт редизайна · компьютер и телефон, одна и та же страница</p>
+    </div>
+    <div class="controls">
+      <select id="speed" aria-label="Скорость">
+        <option value="60">Медленно</option>
+        <option value="40" selected>Обычно</option>
+        <option value="25">Быстро</option>
+      </select>
+      <button type="button" id="restart">Сначала</button>
+      <button type="button" class="is-primary" id="toggle">Пауза</button>
+    </div>
+  </header>
+  <div class="progress" aria-hidden="true"><span id="bar"></span></div>
+
+  <main class="stage" id="stage">
+    <div class="device">
+      <div class="browser" id="desk">
+        <div class="browser__bar"><i></i><i></i><i></i><span class="browser__url">zubzdorov.ru</span></div>
+        <div class="screen" id="deskScreen">
+          <iframe src="index.html" width="1280" height="800" title="ПК-версия" tabindex="-1"></iframe>
+        </div>
+      </div>
+      <span class="label">Компьютер · 1280 px</span>
+    </div>
+    <div class="device">
+      <div class="phone" id="phone">
+        <div class="screen" id="phoneScreen">
+          <div class="status" id="phoneStatus" aria-hidden="true"><span>9:41</span><span class="status__island"></span><span class="status__icons"><i></i><i></i><i></i><i></i><b></b></span></div>
+          <iframe src="index.html" width="375" height="812" title="Мобильная версия" tabindex="-1"></iframe>
+        </div>
+      </div>
+      <span class="label">Телефон · 375 px</span>
+    </div>
+  </main>
+
+  <script>
+    // Витрина: оба фрейма прокручиваются по одной шкале времени (доля страницы 0…1),
+    // поэтому разделы на ПК и телефоне идут вровень, хотя мобильная страница длиннее.
+    const frames = [...document.querySelectorAll('iframe')];
+    const desk = { frame: frames[0], w: 1280, h: 800, top: 0 };
+    const phone = { frame: frames[1], w: 375, h: 812, top: 44 }; // top — строка состояния над страницей
+    const BAR_H = 37;          // полоса браузера + граница
+    const PHONE_PAD = 22;      // рамка телефона с двух сторон
+    const GAP = 48;
+    const phoneRatio = phone.w / (phone.h + phone.top);
+
+    // Подгоняем оба устройства под окно: ширина ПК-экрана w, высота телефона = высоте окна браузера
+    function layout() {
+      const stage = document.getElementById('stage');
+      const narrow = window.innerWidth <= 760;
+      const cs = getComputedStyle(stage);
+      const availW = stage.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      const availH = stage.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - 32; // подпись
+      let w;
+      if (narrow) {
+        w = availW;
+      } else {
+        // w + ширина телефона + зазор = availW; телефон по высоте равен окну браузера
+        const k = (desk.h / desk.w) * phoneRatio; // ширина телефона на 1px ширины ПК
+        w = Math.min((availW - GAP - PHONE_PAD - (BAR_H - PHONE_PAD) * phoneRatio) / (1 + k),
+                     (availH - BAR_H) * desk.w / desk.h);
+      }
+      w = Math.max(280, Math.floor(w));
+      const ds = w / desk.w;
+      setScreen('deskScreen', desk, ds);
+      const totalDeskH = desk.h * ds + BAR_H;
+      const phoneH = narrow ? Math.min(680, window.innerHeight * 0.8) : totalDeskH - PHONE_PAD;
+      const ps = phoneH / (phone.h + phone.top);
+      setScreen('phoneScreen', phone, ps);
+      document.getElementById('phoneStatus').style.transform = `scale(${ps})`;
+    }
+    function setScreen(id, d, s) {
+      const el = document.getElementById(id);
+      el.style.width = Math.round(d.w * s) + 'px';
+      el.style.height = Math.round((d.h + d.top) * s) + 'px';
+      d.frame.style.top = Math.round(d.top * s) + 'px';
+      d.frame.style.transform = `scale(${s})`;
+    }
+    window.addEventListener('resize', layout);
+    layout();
+
+    // Шкала: пауза наверху → плавно вниз → пауза внизу → быстро наверх
+    const HOLD_TOP = 1.5, HOLD_BOTTOM = 2.5, BACK = 3;
+    const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+    let down = 40, t = 0, playing = true, last = null;
+    const bar = document.getElementById('bar');
+
+    function progressAt(time) {
+      const cycle = HOLD_TOP + down + HOLD_BOTTOM + BACK;
+      const x = time % cycle;
+      if (x < HOLD_TOP) return { p: 0, bar: 0 };
+      if (x < HOLD_TOP + down) { const k = (x - HOLD_TOP) / down; return { p: ease(k), bar: k }; }
+      if (x < HOLD_TOP + down + HOLD_BOTTOM) return { p: 1, bar: 1 };
+      const k = (x - HOLD_TOP - down - HOLD_BOTTOM) / BACK;
+      return { p: 1 - ease(k), bar: 1 - k };
+    }
+    function send(p) {
+      frames.forEach((f) => f.contentWindow && f.contentWindow.postMessage({ showcase: 'progress', p }, '*'));
+    }
+    function tick(now) {
+      if (last !== null && playing) t += (now - last) / 1000;
+      last = now;
+      const s = progressAt(t);
+      send(s.p);
+      bar.style.width = (s.bar * 100).toFixed(2) + '%';
+      requestAnimationFrame(tick);
+    }
+
+    // Стартуем, когда обе страницы загрузились (иначе первые команды уйдут в пустоту)
+    let ready = 0;
+    window.addEventListener('message', (e) => {
+      if (e.data && e.data.showcase === 'ready' && ++ready === frames.length) requestAnimationFrame(tick);
+    });
+
+    const toggle = document.getElementById('toggle');
+    const setPlaying = (on) => { playing = on; toggle.textContent = on ? 'Пауза' : 'Пуск'; };
+    toggle.addEventListener('click', () => setPlaying(!playing));
+    document.getElementById('restart').addEventListener('click', () => { t = 0; setPlaying(true); });
+    document.getElementById('speed').addEventListener('change', (e) => {
+      // меняем длительность так, чтобы страница не прыгнула: сохраняем долю пройденного пути вниз
+      const old = down;
+      down = Number(e.target.value);
+      if (t > HOLD_TOP && t < HOLD_TOP + old) t = HOLD_TOP + (t - HOLD_TOP) * down / old;
+      else t = 0;
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.code === 'Space' && !e.target.closest('button, select')) { e.preventDefault(); setPlaying(!playing); }
+    });
+  </script>
+</body>
+</html>
